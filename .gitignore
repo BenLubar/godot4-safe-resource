@@ -1,3 +1,4 @@
+.cache
 .sconsign.dblite
 compile_commands.json
 project/.godot/
@@ -6,3 +7,7 @@ project/bin/*.dll
 *.o
 *.os
 src/gen/
+
+# not included as submodules because they are intended to be symlinked from the parent project
+godot-cpp
+godot4-cpp-ext

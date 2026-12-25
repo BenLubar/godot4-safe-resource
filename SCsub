@@ -9,6 +9,6 @@ env_gsr = env.Clone()
 
 sources = Glob("src/*.cpp")
 
-gsr_objects = [env_gsr.SharedObject(file) for file in sources]
+gsr_objects = [env_gsr.File(file) for file in sources]
 
 Return("gsr_objects")

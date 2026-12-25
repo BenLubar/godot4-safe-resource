@@ -3,8 +3,12 @@
 env = SConscript("godot-cpp/SConstruct")
 
 env.Append(CPPDEFINES=["GODOT_SAFE_RESOURCE_STANDALONE"])
+env.Append(CPPPATH=["dummy_dry_extra/"])
 
-sources = SConscript("./SCsub", {"env": env})
+env.Tool("godot4_cpp_ext", toolpath=["godot4-cpp-ext/tools"])
+
+main_sources = SConscript("./SCsub", {"env": env})
+sources = env.InitDRY(main_sources, no_pch=env.get("no_pch", False))
 
 if env["target"] in ["editor", "template_debug"]:
 	doc_data = env.GodotCPPDocData("src/gen/doc_data.gen.cpp", source=Glob("doc_classes/*.xml"))

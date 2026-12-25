@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="GSRSkeleton3D" inherits="GSRNode3D" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="create_from_node" qualifiers="static">
+			<return type="GSRSkeleton3D" />
+			<param index="0" name="node" type="Skeleton3D" />
+			<description>
+			</description>
+		</method>
+		<method name="create_node" qualifiers="const">
+			<return type="Skeleton3D" />
+			<description>
+			</description>
+		</method>
+	</methods>
+	<members>
+		<member name="bones" type="GSRSkeleton3DBone[]" setter="set_bones" getter="get_bones" default="[]">
+		</member>
+	</members>
+</class>

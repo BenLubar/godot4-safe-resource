@@ -1,0 +1,56 @@
+[configuration]
+
+entry_symbol = "safe_resource_library_init"
+compatibility_minimum = "4.8"
+reloadable = true
+
+[libraries]
+macos.single.debug = "./libgodotsaferesource.macos.template_debug.dylib"
+macos.double.debug = "./libgodotsaferesource.macos.template_debug.double.dylib"
+macos.single.release = "./libgodotsaferesource.macos.template_release.dylib"
+macos.double.release = "./libgodotsaferesource.macos.template_debug.double.dylib"
+
+ios.arm64.single.debug = "./libgodotsaferesource.ios.template_debug.arm64.dylib"
+ios.arm64.double.debug = "./libgodotsaferesource.ios.template_debug.arm64.double.dylib"
+ios.arm64.single.release = "./libgodotsaferesource.ios.template_release.arm64.dylib"
+ios.arm64.double.release = "./libgodotsaferesource.ios.template_release.arm64.double.dylib"
+
+windows.x86_32.single.debug = "./godotsaferesource.windows.template_debug.x86_32.dll"
+windows.x86_32.double.debug = "./godotsaferesource.windows.template_debug.x86_32.double.dll"
+windows.x86_32.single.release = "./godotsaferesource.windows.template_release.x86_32.dll"
+windows.x86_32.double.release = "./godotsaferesource.windows.template_release.x86_32.double.dll"
+
+windows.x86_64.single.debug = "./godotsaferesource.windows.template_debug.x86_64.dll"
+windows.x86_64.double.debug = "./godotsaferesource.windows.template_debug.x86_64.double.dll"
+windows.x86_64.single.release = "./godotsaferesource.windows.template_release.x86_64.dll"
+windows.x86_64.double.release = "./godotsaferesource.windows.template_release.x86_64.double.dll"
+
+linux.x86_64.single.debug = "./libgodotsaferesource.linux.template_debug.x86_64.so"
+linux.x86_64.double.debug = "./libgodotsaferesource.linux.template_debug.x86_64.double.so"
+linux.x86_64.single.release = "./libgodotsaferesource.linux.template_release.x86_64.so"
+linux.x86_64.double.release = "./libgodotsaferesource.linux.template_release.x86_64.double.so"
+
+linux.arm64.single.debug = "./libgodotsaferesource.linux.template_debug.arm64.so"
+linux.arm64.double.debug = "./libgodotsaferesource.linux.template_debug.arm64.double.so"
+linux.arm64.single.release = "./libgodotsaferesource.linux.template_release.arm64.so"
+linux.arm64.double.release = "./libgodotsaferesource.linux.template_release.arm64.double.so"
+
+linux.rv64.single.debug = "./libgodotsaferesource.linux.template_debug.rv64.so"
+linux.rv64.double.debug = "./libgodotsaferesource.linux.template_debug.rv64.double.so"
+linux.rv64.single.release = "./libgodotsaferesource.linux.template_release.rv64.so"
+linux.rv64.double.release = "./libgodotsaferesource.linux.template_release.rv64.double.so"
+
+android.x86_64.single.debug = "./libgodotsaferesource.android.template_debug.x86_64.so"
+android.x86_64.double.debug = "./libgodotsaferesource.android.template_debug.x86_64.double.so"
+android.x86_64.single.release = "./libgodotsaferesource.android.template_release.x86_64.so"
+android.x86_64.double.release = "./libgodotsaferesource.android.template_release.x86_64.double.so"
+
+android.arm64.single.debug = "./libgodotsaferesource.android.template_debug.arm64.so"
+android.arm64.double.debug = "./libgodotsaferesource.android.template_debug.arm64.double.so"
+android.arm64.single.release = "./libgodotsaferesource.android.template_release.arm64.so"
+android.arm64.double.release = "./libgodotsaferesource.android.template_release.arm64.double.so"
+
+web.wasm32.single.debug = "./libgodotsaferesource.web.template_debug.wasm32.nothreads.wasm"
+web.wasm32.double.debug = "./libgodotsaferesource.web.template_release.wasm32.double.nothreads.wasm"
+web.wasm32.single.release = "./libgodotsaferesource.web.template_release.wasm32.nothreads.wasm"
+web.wasm32.double.release = "./libgodotsaferesource.web.template_release.wasm32.double.nothreads.wasm"

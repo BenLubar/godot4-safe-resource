@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="GSRSkeletonModifier3D" inherits="GSRNode3D" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="create_from_node" qualifiers="static">
+			<return type="GSRSkeletonModifier3D" />
+			<param index="0" name="node" type="SkeletonModifier3D" />
+			<description>
+			</description>
+		</method>
+		<method name="create_node" qualifiers="const">
+			<return type="SkeletonModifier3D" />
+			<description>
+			</description>
+		</method>
+	</methods>
+	<members>
+		<member name="active" type="bool" setter="set_active" getter="is_active" default="true">
+		</member>
+		<member name="influence" type="float" setter="set_influence" getter="get_influence" default="1.0">
+		</member>
+	</members>
+</class>
