@@ -1,0 +1,14 @@
+#!/usr/bin/env python
+
+Import("env")
+
+# give parent environment access to godot-cpp bindings for types
+env.Append(CPPPATH=[env.Dir("src/")])
+
+env_gsr = env.Clone()
+
+sources = Glob("src/*.cpp")
+
+gsr_objects = [env_gsr.SharedObject(file) for file in sources]
+
+Return("gsr_objects")
