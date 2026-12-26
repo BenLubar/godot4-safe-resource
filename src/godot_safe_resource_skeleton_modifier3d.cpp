@@ -3,6 +3,7 @@
 #include "godot_safe_resource_skeleton_modifier3d.h"
 
 #include "godot_safe_resource_look_at_modifier3d.h"
+#include "godot_safe_resource_spring_bone_simulator3d.h"
 
 void GSRSkeletonModifier3D::_bind_methods() {
 	BIND_PROPERTY_IS(Variant::BOOL, active);
@@ -12,7 +13,8 @@ void GSRSkeletonModifier3D::_bind_methods() {
 }
 
 GSR_CREATE_FROM_NODE_SUBCLASS(SkeletonModifier3D,
-		GSR_NODE_SUBCLASS(LookAtModifier3D););
+		GSR_NODE_SUBCLASS(LookAtModifier3D);
+		GSR_NODE_SUBCLASS(SpringBoneSimulator3D););
 
 Node3D *GSRSkeletonModifier3D::_create_node_3d() const {
 	SkeletonModifier3D *modifier = _create_modifier();
