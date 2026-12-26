@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="GSRSpringBoneSimulator3D" inherits="GSRSkeletonModifier3D" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<members>
+		<member name="chains" type="GSRSpringBoneSimulator3DChain[]" setter="set_chains" getter="get_chains" default="[]">
+		</member>
+		<member name="collisions" type="GSRSpringBoneCollision3D[]" setter="set_collisions" getter="get_collisions" default="[]">
+		</member>
+		<member name="external_force" type="Vector3" setter="set_external_force" getter="get_external_force" default="Vector3(0, 0, 0)">
+		</member>
+	</members>
+</class>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="GSRSpringBoneSimulator3DJoint" inherits="Resource" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<members>
+		<member name="drag" type="float" setter="set_drag" getter="get_drag" default="0.0">
+		</member>
+		<member name="gravity" type="float" setter="set_gravity" getter="get_gravity" default="0.0">
+		</member>
+		<member name="gravity_direction" type="Vector3" setter="set_gravity_direction" getter="get_gravity_direction" default="Vector3(0, -1, 0)">
+		</member>
+		<member name="radius" type="float" setter="set_radius" getter="get_radius" default="0.1">
+		</member>
+		<member name="rotation_axis" type="int" setter="set_rotation_axis" getter="get_rotation_axis" enum="SkeletonModifier3D.RotationAxis" default="3">
+		</member>
+		<member name="rotation_axis_vector" type="Vector3" setter="set_rotation_axis_vector" getter="get_rotation_axis_vector" default="Vector3(1, 0, 0)">
+		</member>
+		<member name="stiffness" type="float" setter="set_stiffness" getter="get_stiffness" default="1.0">
+		</member>
+	</members>
+</class>

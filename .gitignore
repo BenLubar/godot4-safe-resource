@@ -1,6 +1,7 @@
 .cache
 .sconsign.dblite
 compile_commands.json
+extension_api.json
 project/.godot/
 project/bin/*.so
 project/bin/*.dll

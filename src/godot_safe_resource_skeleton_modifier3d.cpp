@@ -11,15 +11,8 @@ void GSRSkeletonModifier3D::_bind_methods() {
 	GSR_BIND_CREATE_NODE;
 }
 
-Ref<GSRSkeletonModifier3D> GSRSkeletonModifier3D::create_from_node(SkeletonModifier3D *p_node) {
-	ERR_FAIL_NULL_V(p_node, nullptr);
-
-	if (LookAtModifier3D *node = Object::cast_to<LookAtModifier3D>(p_node)) {
-		return GSRLookAtModifier3D::_create_from_node(node);
-	}
-
-	ERR_FAIL_V_MSG(nullptr, "unhandled subclass of SkeletonModifier3D: " + p_node->get_class());
-}
+GSR_CREATE_FROM_NODE_SUBCLASS(SkeletonModifier3D,
+		GSR_NODE_SUBCLASS(LookAtModifier3D););
 
 Node3D *GSRSkeletonModifier3D::_create_node_3d() const {
 	SkeletonModifier3D *modifier = _create_modifier();

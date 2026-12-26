@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<class name="GSRSpringBoneCollision3D" inherits="GSRNode3D" api_type="extension" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/godotengine/godot/master/doc/class.xsd">
+	<brief_description>
+	</brief_description>
+	<description>
+	</description>
+	<tutorials>
+	</tutorials>
+	<methods>
+		<method name="create_from_node" qualifiers="static">
+			<return type="GSRSpringBoneCollision3D" />
+			<param index="0" name="node" type="SpringBoneCollision3D" />
+			<description>
+			</description>
+		</method>
+		<method name="create_node" qualifiers="const">
+			<return type="SpringBoneCollision3D" />
+			<description>
+			</description>
+		</method>
+	</methods>
+	<members>
+		<member name="bone_name" type="String" setter="set_bone_name" getter="get_bone_name" default="&quot;&quot;">
+		</member>
+		<member name="position_offset" type="Vector3" setter="set_position_offset" getter="get_position_offset" default="Vector3(0, 0, 0)">
+		</member>
+		<member name="rotation_offset" type="Quaternion" setter="set_rotation_offset" getter="get_rotation_offset" default="Quaternion(0, 0, 0, 1)">
+		</member>
+	</members>
+</class>

@@ -5,6 +5,8 @@
 #include "godot_safe_resource_node3d.h"
 #include "godot_safe_resource_skeleton3d.h"
 #include "godot_safe_resource_skeleton_modifier3d.h"
+#include "godot_safe_resource_spring_bone_collision3d.h"
+#include "godot_safe_resource_spring_bone_simulator3d.h"
 
 void initialize_safe_resource_module(ModuleInitializationLevel p_level) {
 	if (p_level != MODULE_INITIALIZATION_LEVEL_SCENE) {
@@ -14,11 +16,21 @@ void initialize_safe_resource_module(ModuleInitializationLevel p_level) {
 	GDREGISTER_CLASS(GSRNode3D);
 
 	GDREGISTER_CLASS(GSRCollisionShape3D);
-	GDREGISTER_CLASS(GSRSkeleton3D);
+
 	GDREGISTER_CLASS(GSRSkeleton3DBone);
+	GDREGISTER_CLASS(GSRSkeleton3D);
 
 	GDREGISTER_ABSTRACT_CLASS(GSRSkeletonModifier3D);
 	GDREGISTER_CLASS(GSRLookAtModifier3D);
+
+	GDREGISTER_ABSTRACT_CLASS(GSRSpringBoneCollision3D);
+	GDREGISTER_CLASS(GSRSpringBoneCollisionCapsule3D);
+	GDREGISTER_CLASS(GSRSpringBoneCollisionPlane3D);
+	GDREGISTER_CLASS(GSRSpringBoneCollisionSphere3D);
+
+	GDREGISTER_CLASS(GSRSpringBoneSimulator3DJoint);
+	GDREGISTER_CLASS(GSRSpringBoneSimulator3DChain);
+	GDREGISTER_CLASS(GSRSpringBoneSimulator3D);
 }
 
 void uninitialize_safe_resource_module(ModuleInitializationLevel p_level) {
